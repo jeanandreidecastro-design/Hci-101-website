@@ -1,0 +1,133 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="theme-color" content="#7c3aed">
+  <title>Skywheel Park — Your day starts at the gate</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700;800&family=Outfit:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+  <main id="authView" class="auth-shell">
+    <section class="auth-visual">
+      <div class="brand"><span class="brand-mark">✦</span> SKYWHEEL PARK</div>
+      <div class="auth-hero-copy">
+        <span class="eyebrow">MAKE TODAY A GOOD DAY</span>
+        <h1>Your day<br>starts at the gate.</h1>
+        <p>One pass. More memories. Get ready for a day full of fun.</p>
+      </div>
+      <div class="hero-wheel" aria-hidden="true"><div class="wheel-spokes"></div><div class="wheel-hub"></div></div>
+      <div class="visual-footer">RIDES · FOOD · SHOWS · MEMORIES</div>
+    </section>
+
+    <section class="auth-panel-wrap">
+      <div class="auth-panel" id="loginPanel">
+        <div class="mini-brand">SKYWHEEL PARK <span>PASS</span></div>
+        <p class="eyebrow purple">WELCOME BACK!</p>
+        <h2>Ready for another adventure?</h2>
+        <p class="muted">Log in to open your digital park pass.</p>
+        <form id="loginForm">
+          <label>Email address<input id="loginEmail" type="email" placeholder="example@gmail.com" required></label>
+          <label>Password<input id="loginPassword" type="password" placeholder="Enter your password" required></label>
+          <div class="form-row"><label class="check"><input type="checkbox" id="rememberMe"> Remember me</label><button type="button" class="text-button" id="forgotBtn">Forgot password?</button></div>
+          <button class="primary-btn full" type="submit">LOG IN</button>
+        </form>
+        <p class="auth-switch">Need an account? <button class="text-button" data-show="register">SIGN UP</button></p>
+        <p class="demo-note">Demo tip: register an account or use any email and password.</p>
+      </div>
+
+      <div class="auth-panel hidden" id="registerPanel">
+        <div class="mini-brand">SKYWHEEL PARK <span>NEW PASS</span></div>
+        <p class="eyebrow purple">GET YOUR PARK PASS.</p>
+        <h2>Let the fun begin.</h2>
+        <p class="muted">Create an account to book rides and skip the ticket line.</p>
+        <form id="registerForm">
+          <label>Full name<input id="regName" type="text" placeholder="Your full name" required></label>
+          <label>Mobile number<input id="regMobile" type="tel" placeholder="09XX XXX XXXX" required></label>
+          <label>Email address<input id="regEmail" type="email" placeholder="example@gmail.com" required></label>
+          <label>Birthdate<input id="regBirthdate" type="date" required></label>
+          <label>Pass type<select id="regPass"><option>Regular Day Pass</option><option>Family Day Pass</option><option>VIP Day Pass</option></select></label>
+          <label>Password<input id="regPassword" type="password" minlength="8" placeholder="At least 8 characters" required></label>
+          <button class="primary-btn full" type="submit">CREATE MY PASS</button>
+        </form>
+        <p class="auth-switch">Already have an account? <button class="text-button" data-show="login">LOG IN</button></p>
+      </div>
+    </section>
+  </main>
+
+  <main id="appView" class="app-shell hidden">
+    <aside class="sidebar">
+      <a class="side-brand" href="#"><span class="brand-mark">✦</span><span>SKYWHEEL<br><small>PARK</small></span></a>
+      <div class="side-user"><div class="avatar" id="sideAvatar">J</div><div><strong id="sideName">Jay Adobas</strong><small id="sideEmail">guest@example.com</small></div></div>
+      <nav class="side-nav">
+        <button class="nav-item active" data-page="home"><span>⌂</span> Home</button>
+        <button class="nav-item" data-page="rides"><span>✥</span> Rides</button>
+        <button class="nav-item" data-page="pass"><span>▣</span> My Pass</button>
+        <button class="nav-item" data-page="profile"><span>◉</span> Profile</button>
+      </nav>
+      <div class="sidebar-bottom"><div class="open-status"><i></i><span>Park is open<br><b>10:00 AM – 9:00 PM</b></span></div><button class="logout-btn" id="logoutBtn">↪ Log out</button></div>
+    </aside>
+
+    <section class="main-area">
+      <header class="topbar">
+        <div><span class="eyebrow">SKYWHEEL PARK</span><h1 id="pageHeading">Welcome to the park</h1></div>
+        <div class="top-actions"><span class="open-pill"><i></i> OPEN TODAY</span><button class="icon-btn" aria-label="Notifications" id="notificationBtn">♧</button><div class="avatar small" id="topAvatar">J</div></div>
+      </header>
+
+      <section class="page active" id="homePage">
+        <div class="welcome-banner">
+          <div class="banner-content"><span class="eyebrow light">GOOD EVENING, <b id="welcomeName">JAY</b></span><h2>Ready for the park?</h2><p>Your next great memory is just one ride away.</p><button class="search-box" id="searchRidesBtn">⌕ <span>Search rides, food, shows</span><b>→</b></button></div>
+          <div class="banner-art"><div class="art-wheel"><span>✦</span></div><div class="art-orbit"></div></div>
+        </div>
+        <div class="section-heading"><div><span class="eyebrow purple">TODAY AT THE PARK</span><h2>Make the most of today</h2><p class="muted">Open 10:00 AM – 9:00 PM</p></div><button class="outline-btn" data-page="pass">MY PASS ↗</button></div>
+        <div class="home-grid">
+          <div class="feature-card purple-card"><span class="feature-icon">✧</span><h3>Your park pass</h3><p>Keep your digital ticket ready at the entrance.</p><button data-page="pass">View my pass →</button></div>
+          <div class="feature-card"><span class="feature-icon">◷</span><h3>Plan your day</h3><p>Check ride wait times and find your next adventure.</p><button data-page="rides">Explore rides →</button></div>
+        </div>
+        <div class="section-heading rides-heading"><div><span class="eyebrow purple">DON'T MISS OUT</span><h2>Popular rides</h2></div><button class="text-button" data-page="rides">See all →</button></div>
+        <div class="ride-grid" id="popularRides"></div>
+      </section>
+
+      <section class="page" id="ridesPage">
+        <div class="page-intro"><span class="eyebrow purple">FIND YOUR THRILL</span><h2>Pick your next adventure.</h2><p class="muted">Pick a ride and check the wait time.</p></div>
+        <div class="ride-tools"><div class="filter-tabs" id="filterTabs"><button class="selected" data-filter="All">All</button><button data-filter="Thrill">Thrill</button><button data-filter="Family">Family</button><button data-filter="Kids">Kids</button></div><input class="ride-search" id="rideSearch" type="search" placeholder="⌕ Search rides..."></div>
+        <div class="ride-list" id="rideList"></div>
+      </section>
+
+      <section class="page" id="passPage">
+        <div class="page-intro"><span class="eyebrow purple">YOUR TICKET TO FUN</span><h2>My Pass</h2><p class="muted">Show this at the park entrance.</p></div>
+        <div class="pass-tabs"><button class="selected">Active</button><button id="pastTab">Past</button></div>
+        <article class="ticket">
+          <div class="ticket-top"><span>SKYWHEEL PARK PASS</span><span>ADMIT ONE</span></div>
+          <h2 id="ticketName">JAY ADOBAS</h2>
+          <div class="ticket-details"><div><small>PARK TYPE</small><b id="ticketType">Regular Day Pass</b></div><div><small>PASS NO.</small><b id="ticketNumber">OP-012345</b></div></div>
+          <div class="barcode" aria-label="Decorative ticket barcode"></div>
+          <p class="scan-caption">SCAN AT THE ENTRANCE</p>
+          <div class="ticket-bottom"><span>✦</span><span>YOUR DAY. YOUR ADVENTURE.</span><span>✦</span></div>
+        </article>
+        <div class="pass-actions"><button class="primary-btn" id="bookRidesBtn">BOOK RIDES</button><button class="outline-btn" id="buyPassBtn">BUY ANOTHER TICKET</button></div>
+      </section>
+
+      <section class="page" id="profilePage">
+        <div class="page-intro"><span class="eyebrow purple">YOUR ACCOUNT</span><h2>Profile</h2><p class="muted">Manage your account and park preferences.</p></div>
+        <div class="profile-card"><div class="avatar large" id="profileAvatar">J</div><div><h3 id="profileName">Jay Adobas</h3><p id="profileEmail">guest@example.com</p><span class="member-tag" id="profilePassType">Regular Day Pass</span></div><button class="outline-btn" id="editProfileBtn">EDIT</button></div>
+        <div class="settings-list">
+          <button class="setting-row" id="personalBtn"><span><b>Personal information</b><small>Manage your contact details</small></span><span>›</span></button>
+          <button class="setting-row" id="paymentBtn"><span><b>Payment methods</b><small>Manage saved payment options</small></span><span>›</span></button>
+          <button class="setting-row" id="notificationSettingsBtn"><span><b>Notifications</b><small>Ride updates and park news</small></span><span>›</span></button>
+          <button class="setting-row" id="helpBtn"><span><b>Help and support</b><small>FAQs and contact information</small></span><span>›</span></button>
+          <button class="setting-row danger" id="profileLogoutBtn"><span><b>Log out</b><small>Sign out of your account</small></span><span>›</span></button>
+        </div>
+      </section>
+      <nav class="mobile-nav">
+        <button class="active" data-page="home"><span>⌂</span>Home</button><button data-page="rides"><span>✥</span>Rides</button><button data-page="pass"><span>▣</span>My Pass</button><button data-page="profile"><span>◉</span>Profile</button>
+      </nav>
+    </section>
+  </main>
+  <div class="toast" id="toast" role="status"></div>
+  <script src="js/app.js"></script>
+</body>
+</html>
